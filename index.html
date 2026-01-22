@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>day7</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 16px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>day 7 - Event Listener</h1>
+
+    <p id="angka">0</p>
+
+    <button id="btnTambah">Tambah</button>
+    <button id="btnReset">Reset</button>
+
+    <script>
+        let angka = 0;
+
+        const tesAngka = document.getElementById("angka");
+        const btnTambah = doccument.getElementById("btnTambah");
+        const btnReset = document.getElementById("btnReset");
+
+        btnTambah.addEventListen("click", function () {
+            angka++;
+            tesAngka.innerText = angka;
+        });
+
+        btnReset.addEventListen("click", function () {
+            angka = 0;
+            teksAngka.innerText = angka;
+        });
+    </script>
+</body>
+</html>
